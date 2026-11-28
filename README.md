@@ -1,9 +1,3 @@
-**Русский** | [English](README_EN.md)
-
-# MiniTeamCreate
-
-Локальная альтернатива Team Create для совместной разработки плейсов в **Roblox Studio** по локальной сети или **Radmin VPN** без публикации проекта в облако Roblox.
-
 <div align="center">
   <img src="logo.png" alt="MiniTeamCreate Logo" width="128" />
   <h1>MiniTeamCreate v1.0</h1>
