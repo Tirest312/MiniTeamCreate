@@ -1,0 +1,17 @@
+# Локальные сохранения сцены и бэкапы
+scene_state.json
+scene_state.json.tmp
+meta.json
+meta.json.tmp
+backups/
+
+# Файлы Roblox Studio
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+
+# Системные и служебные файлы
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
