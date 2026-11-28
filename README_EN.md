@@ -1,6 +1,6 @@
 [Русский](README.md) | **English**
 
-# MiniTeamCreate v1.0
+# MiniTeamCreate
 
 A local alternative to Roblox Team Create for collaborative **Roblox Studio** development over LAN or **Radmin VPN** without publishing your place to the Roblox cloud.
 
