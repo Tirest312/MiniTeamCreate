@@ -1,4 +1,4 @@
-# MiniTeamCreate v1.0
+# MiniTeamCreate
 
 Локальная альтернатива Team Create для совместной разработки плейсов в **Roblox Studio** по локальной сети или **Radmin VPN** без публикации проекта в облако Roblox.
 
