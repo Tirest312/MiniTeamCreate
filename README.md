@@ -1,11 +1,11 @@
 <div align="center">
   <img src="logo.png" alt="MiniTeamCreate Logo" width="128" />
-  <h1>MiniTeamCreate v1.0</h1>
+  <h1>MiniTeamCreate</h1>
   <p><strong>Русский</strong> | <a href="README_EN.md">English</a></p>
   <p>Локальная альтернатива Team Create для совместной разработки плейсов в <strong>Roblox Studio</strong> по локальной сети или <strong>Radmin VPN</strong> без публикации проекта в облако Roblox.</p>
   <p>
     <a href="https://github.com/Tirest312/MiniTeamCreate/releases">
-      <img src="https://img.shields.io/badge/Релизы-Скачать_v1.0-3b82f6?style=for-the-badge&logo=github" alt="Скачать релиз" />
+      <img src="https://img.shields.io/badge/Релизы-Скачать-3b82f6?style=for-the-badge&logo=github" alt="Скачать релиз" />
     </a>
   </p>
 </div>
