@@ -1,8 +1,9 @@
-[Русский](README.md) | **English**
-
-# MiniTeamCreate
-
-A local alternative to Roblox Team Create for collaborative **Roblox Studio** development over LAN or **Radmin VPN** without publishing your place to the Roblox cloud.
+<div align="center">
+  <img src="logo.png" alt="MiniTeamCreate Logo" width="128" />
+  <h1>MiniTeamCreate v1.0</h1>
+  <p><a href="README.md">Русский</a> | <strong>English</strong></p>
+  <p>A local alternative to Roblox Team Create for collaborative <strong>Roblox Studio</strong> development over LAN or <strong>Radmin VPN</strong> without publishing your place to the Roblox cloud.</p>
+</div>
 
 Consists of two standalone files with zero external dependencies (plus `start.bat` for one-click launch on Windows):
 - `server.js` — lightweight Node.js HTTP server (built-in modules only).
