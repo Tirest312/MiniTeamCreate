@@ -1008,6 +1008,14 @@ function gracefulShutdown() {
 process.on("SIGINT", gracefulShutdown);
 process.on("SIGTERM", gracefulShutdown);
 
+server.on("error", (err) => {
+  if (err.code === "EADDRINUSE") {
+    console.error(`[Error] Порт ${PORT} уже занят! Скорее всего, сервер уже запущен в другом окне.`);
+    process.exit(1);
+  }
+  throw err;
+});
+
 server.listen(PORT, "0.0.0.0", () => {
   console.log(`MiniTeamCreate v1.0 запущен на порту ${PORT}`);
   console.log(`Адрес для хоста: http://127.0.0.1:${PORT}`);

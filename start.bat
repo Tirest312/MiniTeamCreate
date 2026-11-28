@@ -3,18 +3,24 @@ chcp 65001 >nul
 title MiniTeamCreate Server v1.0
 cd /d "%~dp0"
 
+if not exist "server.js" (
+    echo [ERROR] server.js not found! Keep start.bat in the same folder as server.js.
+    pause
+    exit /b 1
+)
+
 where node >nul 2>nul
 if errorlevel 1 (
-    echo [ERROR] Node.js не найден / Node.js is not installed!
-    echo Скачайте и установите Node.js LTS: https://nodejs.org/
-    echo После установки перезапустите start.bat.
+    echo [ERROR] Node.js is not installed!
+    echo Download Node.js LTS: https://nodejs.org/
+    echo After installation, run start.bat again.
     echo.
     pause
     exit /b 1
 )
 
-echo Запуск MiniTeamCreate Server...
+echo Starting MiniTeamCreate Server...
 node server.js
 echo.
-echo Сервер остановлен.
+echo Server stopped.
 pause
